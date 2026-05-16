@@ -11,13 +11,35 @@ const database = {
            "https://images.unsplash.com/photo-1501854140801-50d01698950b?q=80&w=1000&auto=format&fit=crop", // Gamb ar 3: Suasana
         ],
         about: "Kedai Kopi Rumasa adalah ruang yang dirancang untuk mengajak pengunjung menikmati momen dengan lebih pelan dan penuh makna. Tempat ini mengusung konsep healing space, dengan suasana yang nyaman, tenang, dan menyatu dengan alam. Menawarkan pemandangan sawah hijau yang menenangkan dan udara segar yang membuat setiap kunjungan terasa seperti sebuah pelarian dari hiruk-pikuk kota. Area outdoor yang luas memungkinkan pengunjung untuk menikmati angin sejuk dan pemandangan alam yang menyejukkan mata, menciptakan ruang untuk relaksasi penuh.",
+      
         facilities: [
-            { name: "Semi Indoor & Outdoor", desc: "Area bersantai dengan sirkulasi udara alam terbuka yang sejuk." },
-            { name: "Kolam Renang", desc: "Fasilitas kolam segar di tengah lanskap hijau persawahan." },
-            { name: "Lapangan Terbuka", desc: "Area luas untuk berbagai aktivitas luar ruangan." },
-            { name: "Parkir Luas", desc: "Daya tampung kendaraan aman dan memadai." },
-            { name: "Playground", desc: "Area bermain yang ramah dan aman untuk anak-anak." }
+            { 
+                name: "Semi Indoor & Outdoor", 
+                desc: "Area bersantai dengan sirkulasi udara alam terbuka yang sejuk.",
+                image: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=400&auto=format&fit=crop"
+            },
+            { 
+                name: "Kolam Renang", 
+                desc: "Fasilitas kolam segar di tengah lanskap hijau persawahan.",
+                image: "https://images.unsplash.com/photo-1576013551627-11971f64baf1?q=80&w=400&auto=format&fit=crop"
+            },
+            { 
+                name: "Lapangan Terbuka", 
+                desc: "Area luas untuk berbagai aktivitas luar ruangan.",
+                image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=400&auto=format&fit=crop"
+            },
+            { 
+                name: "Parkir Luas", 
+                desc: "Daya tampung kendaraan aman dan memadai.",
+                image: "https://images.unsplash.com/photo-1474408886716-087263bef8b1?q=80&w=400&auto=format&fit=crop"
+            },
+            { 
+                name: "Playground", 
+                desc: "Area bermain yang ramah dan aman untuk anak-anak.",
+                image: "https://images.unsplash.com/photo-1595844730298-b960ff86cf55?q=80&w=400&auto=format&fit=crop"
+            }
         ],
+        
         menu: [
             { category: "Signature Coffee", items: [
                 { name: "Kopi Susu Rumasa", price: "38.000" },
@@ -132,13 +154,35 @@ const database = {
             "https://images.unsplash.com/photo-1596423735880-5f2a689b903e?q=80&w=800&auto=format&fit=crop"  // Gambar 3: Makanan
         ],
         about: "Rumasa Hillside berada di kawasan Cipelang, Cijeruk - Bogor. Hadir sebagai ruang yang lebih luas dan family-oriented. Terdiri dari area indoor, outdoor, dan semi-indoor, cocok untuk keluarga yang datang bersama anak-anak. Tersedia playground, area feeding domba, dan ruang terbuka untuk aktivitas bersama. Rumasa Hillside cocok menjadi pilihan untuk buka bersama keluarga besar maupun komunitas dengan suasana yang lebih santai dan aktif.",
+    
         facilities: [
-            { name: "Mini Zoo", desc: "Fasilitas interaksi dengan alam, termasuk memberi makan domba[cite: 155]." },
-            { name: "Kids Swimming Pool", desc: "Kolam renang khusus yang aman untuk buah hati Anda[cite: 154]." },
-            { name: "VIP Room & Semi Indoor", desc: "Ruang privat eksklusif dan area bersantai semi-terbuka[cite: 152, 158]." },
-            { name: "Playground & Baby Playground", desc: "Fasilitas bermain luar ruangan yang luas dan lengkap untuk berbagai usia[cite: 156, 157]." },
-            { name: "Parkir Luas", desc: "Area parkir yang sangat memadai untuk rombongan besar keluarga[cite: 159]." }
+            { 
+                name: "Mini Zoo", 
+                desc: "Fasilitas interaksi dengan alam, termasuk memberi makan domba.",
+                image: "https://images.unsplash.com/photo-1542845348-18e310068a73?q=80&w=400&auto=format&fit=crop" // Gambar domba/zoo
+            },
+            { 
+                name: "Kids Swimming Pool", 
+                desc: "Kolam renang khusus yang aman untuk buah hati Anda.",
+                image: "https://images.unsplash.com/photo-1560541703-a178ba7e7dc3?q=80&w=400&auto=format&fit=crop" // Gambar kolam
+            },
+            { 
+                name: "VIP Room & Semi Indoor", 
+                desc: "Ruang privat eksklusif dan area bersantai semi-terbuka.",
+                image: "https://images.unsplash.com/photo-1582719478250-c894099f72b2?q=80&w=400&auto=format&fit=crop" // Gambar ruangan
+            },
+            { 
+                name: "Playground & Baby Playground", 
+                desc: "Fasilitas bermain luar ruangan yang luas dan lengkap untuk berbagai usia.",
+                image: "https://images.unsplash.com/photo-1595844730298-b960ff86cf55?q=80&w=400&auto=format&fit=crop" // Gambar playground
+            },
+            { 
+                name: "Parkir Luas", 
+                desc: "Area parkir yang sangat memadai untuk rombongan besar keluarga.",
+                image: "https://images.unsplash.com/photo-1474408886716-087263bef8b1?q=80&w=400&auto=format&fit=crop" // Gambar parkiran
+            }
         ],
+       
         menu: [
             { category: "Signature Coffee & Classic", items: [
                 { name: "Kopi Susu Rumasa", price: "38.000" },

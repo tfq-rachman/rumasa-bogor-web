@@ -69,18 +69,25 @@ function renderMenu(locationId, activeTab = 'menu') {
             });
             tabContentHTML += `</div></div>`;
         });
-    } else if (activeTab === 'facilities') {
+    }  else if (activeTab === 'facilities') {
         tabContentHTML += `<div class="space-y-4 fade-in">`;
         data.facilities.forEach(fac => {
+            // Desain baru: Card dengan gambar di sebelah kiri dan teks di kanan
             tabContentHTML += `
-                <div class="bg-earth-50/50 border border-earth-800/5 p-4 rounded-xl">
-                    <h4 class="font-bold text-earth-900 text-base">🌱 ${fac.name}</h4>
-                    <p class="text-xs text-gray-600 mt-1 leading-relaxed">${fac.desc}</p>
+                <div class="bg-white border border-earth-800/10 rounded-2xl overflow-hidden shadow-sm flex items-center group hover:shadow-md transition">
+                    <div class="w-1/3 h-28 relative flex-shrink-0">
+                        <img src="${fac.image}" class="absolute inset-0 w-full h-full object-cover" alt="${fac.name}">
+                    </div>
+                    <div class="w-2/3 p-4">
+                        <h4 class="font-bold text-earth-900 text-sm">🌱 ${fac.name}</h4>
+                        <p class="text-xs text-gray-600 mt-1 leading-relaxed line-clamp-2">${fac.desc}</p>
+                    </div>
                 </div>
             `;
         });
         tabContentHTML += `</div>`;
-    } else if (activeTab === 'about') {
+    }
+     else if (activeTab === 'about') {
         tabContentHTML += `
             <div class="bg-earth-50/30 p-5 rounded-2xl border border-earth-800/5 fade-in">
                 <p class="text-sm text-gray-700 leading-relaxed text-justify">${data.about}</p>
