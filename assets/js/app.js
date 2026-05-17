@@ -80,7 +80,7 @@ function renderMenu(locationId, activeTab = 'menu') {
                     </div>
                     <div class="w-2/3 p-4">
                         <h4 class="font-bold text-earth-900 text-sm">🌱 ${fac.name}</h4>
-                        <p class="text-xs text-gray-600 mt-1 leading-relaxed line-clamp-2">${fac.desc}</p>
+                        <p class="text-xs text-gray-600 mt-1 leading-relaxed">${fac.desc}</p>
                     </div>
                 </div>
             `;

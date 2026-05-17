@@ -16,12 +16,12 @@ const database = {
             { 
                 name: "Semi Indoor & Outdoor", 
                 desc: "Area bersantai dengan sirkulasi udara alam terbuka yang sejuk.",
-                image: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=400&auto=format&fit=crop"
+                image: "https://images.pexels.com/photos/17960624/pexels-photo-17960624.jpeg?auto=compress&cs=tinysrgb&w=400"
             },
             { 
                 name: "Kolam Renang", 
                 desc: "Fasilitas kolam segar di tengah lanskap hijau persawahan.",
-                image: "https://images.unsplash.com/photo-1576013551627-11971f64baf1?q=80&w=400&auto=format&fit=crop"
+                image: "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?q=80&w=400&auto=format&fit=crop&referrerpolicy=no-referrer"
             },
             { 
                 name: "Lapangan Terbuka", 
@@ -31,12 +31,12 @@ const database = {
             { 
                 name: "Parkir Luas", 
                 desc: "Daya tampung kendaraan aman dan memadai.",
-                image: "https://images.unsplash.com/photo-1474408886716-087263bef8b1?q=80&w=400&auto=format&fit=crop"
+                image: "https://images.unsplash.com/photo-1506521781263-d8422e82f27a?q=80&w=400&auto=format&fit=crop&referrerpolicy=no-referrer"
             },
             { 
                 name: "Playground", 
                 desc: "Area bermain yang ramah dan aman untuk anak-anak.",
-                image: "https://images.unsplash.com/photo-1595844730298-b960ff86cf55?q=80&w=400&auto=format&fit=crop"
+                image: "https://images.pexels.com/photos/19230213/pexels-photo-19230213.jpeg?auto=compress&cs=tinysrgb&w=400"
             }
         ],
         
@@ -159,27 +159,27 @@ const database = {
             { 
                 name: "Mini Zoo", 
                 desc: "Fasilitas interaksi dengan alam, termasuk memberi makan domba.",
-                image: "https://images.unsplash.com/photo-1542845348-18e310068a73?q=80&w=400&auto=format&fit=crop" // Gambar domba/zoo
+                image: "https://images.unsplash.com/photo-1534567153574-2b12153a87f0?q=80&w=400&auto=format&fit=crop&referrerpolicy=no-referrer" // Gambar domba/zoo
             },
             { 
                 name: "Kids Swimming Pool", 
                 desc: "Kolam renang khusus yang aman untuk buah hati Anda.",
-                image: "https://images.unsplash.com/photo-1560541703-a178ba7e7dc3?q=80&w=400&auto=format&fit=crop" // Gambar kolam
+                image: "https://images.unsplash.com/photo-1572331165267-854da2b10ccc?q=80&w=400&auto=format&fit=crop&referrerpolicy=no-referrer" // Gambar kolam
             },
             { 
                 name: "VIP Room & Semi Indoor", 
                 desc: "Ruang privat eksklusif dan area bersantai semi-terbuka.",
-                image: "https://images.unsplash.com/photo-1582719478250-c894099f72b2?q=80&w=400&auto=format&fit=crop" // Gambar ruangan
+                image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=400&auto=format&fit=crop&referrerpolicy=no-referrer" // Gambar ruangan
             },
             { 
                 name: "Playground & Baby Playground", 
                 desc: "Fasilitas bermain luar ruangan yang luas dan lengkap untuk berbagai usia.",
-                image: "https://images.unsplash.com/photo-1595844730298-b960ff86cf55?q=80&w=400&auto=format&fit=crop" // Gambar playground
+                image: "https://images.pexels.com/photos/27008266/pexels-photo-27008266.jpeg?auto=compress&cs=tinysrgb&w=400" // Gambar playground
             },
             { 
                 name: "Parkir Luas", 
                 desc: "Area parkir yang sangat memadai untuk rombongan besar keluarga.",
-                image: "https://images.unsplash.com/photo-1474408886716-087263bef8b1?q=80&w=400&auto=format&fit=crop" // Gambar parkiran
+                image: "https://images.pexels.com/photos/11261352/pexels-photo-11261352.jpeg?auto=compress&cs=tinysrgb&w=400" // Gambar parkiran
             }
         ],
        
